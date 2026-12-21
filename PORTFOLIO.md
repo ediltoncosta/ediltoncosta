@@ -63,9 +63,11 @@ Um medidor informa 220 V, depois 195 V e, dois minutos mais tarde, 220 V. Sem le
 
 ## DataCore Labs
 
-**O que fazer quando a IA encontra uma quantidade sem unidade?**
+**Como um gêmeo digital pode ajudar a investigar uma variação de tensão?**
 
-Em uma especificação fictícia, o texto diz “cabo de cobre — 120”. A extração preserva o trecho e o número, deixa a unidade em aberto e encaminha o item para revisão. O orçamento só incorpora o quantitativo quando a fonte permite distinguir metros de unidades.
+Em uma instalação elétrica simulada, o medidor registra 218 V e o gêmeo digital estima 222 V para a mesma carga e o mesmo instante. A diferença de 4 V orienta a investigação. Antes de atribuí-la a uma falha, confiro a sincronização dos relógios, a calibração do sensor e a carga representada no modelo.
+
+Para que outra pessoa possa repetir a comparação, registro separadamente o valor medido, a estimativa e as premissas do modelo.
 
 ---
 

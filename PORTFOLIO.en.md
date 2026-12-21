@@ -63,9 +63,11 @@ A meter reports 220 V, then 195 V, then 220 V two minutes later. Without reading
 
 ## DataCore Labs
 
-**What if AI finds a quantity without a unit?**
+**How can a digital twin help investigate a change in voltage?**
 
-A fictional specification reads “copper cable — 120.” The extraction keeps the source text and the number, leaves the unit open and flags the item for review. The estimate only uses the quantity once the source distinguishes metres from individual items.
+Consider a simulated electrical installation. A meter reports 218 V while the digital twin estimates 222 V for the same load and instant. The 4 V difference gives us a starting point. I check the timestamps, the sensor calibration and the load represented in the model before investigating a possible fault.
+
+I keep the measurement, the estimate and the model assumptions separate so the comparison can be repeated.
 
 ---
 

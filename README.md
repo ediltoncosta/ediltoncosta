@@ -1,12 +1,22 @@
-![Edilton Costa · DataCore · Engenharia Clínica, IA aplicada e arquitetura de software](assets/capa-pt.png)
+![Edilton Costa · DataCore · Engenheiro de Computação e doutorando em Ciência da Computação](assets/capa-pt.png)
 
 **Português**　·　[English](README.en.md)　·　[Portfólio DataCore](PORTFOLIO.md)
 
-Desenvolvo software para engenharia e saúde. Na **DataCore**, trabalho com uma pergunta em mente. **Como quem usa o sistema pode conferir o resultado?** Em um ECG, isso começa pela qualidade do sinal. Em uma obra, pela origem das medidas e dos preços.
+Sou **Edilton Costa**, engenheiro de computação e **doutorando em Ciência da Computação na UNADE**. Pesquiso **qualidade da energia elétrica, telemetria, processamento de sinais e gêmeos digitais**. Meu interesse é entender como as medições de uma instalação crítica ajudam a explicar o comportamento do seu sistema elétrico.
+
+## Formação acadêmica
+
+| Formação | Área |
+| --- | --- |
+| Mestrado | Educação Profissional e Tecnológica |
+| Especialização | Engenharia Elétrica |
+| Especialização | Ciência de Dados e Big Data |
+| Especialização | Engenharia Clínica |
+| Graduação | Engenharia de Computação |
 
 ## Engenharia Clínica
 
-Investigo como identificar falhas na aquisição de sinais biomédicos. Um segundo de dados ausentes pode passar despercebido se o gráfico ligar os pontos dos dois lados da falha. Prefiro mostrar a lacuna e medir o quanto do registro foi preservado.
+Uma falha na aquisição de um sinal biomédico pode desaparecer do gráfico se o software ligar os pontos dos dois lados da interrupção. Neste ensaio de bancada, uso um ECG sintético para mostrar a lacuna e calcular quanto do registro foi preservado.
 
 [![Exemplo sintético de ECG com um segundo ausente em oito. Há 1.750 de 2.000 amostras, ou 87,5% de cobertura.](assets/ecg-pt.png)](PORTFOLIO.md#clinical-datacore)
 
@@ -22,7 +32,7 @@ Investigo como identificar falhas na aquisição de sinais biomédicos. Um segun
 | [DataCore Quality](PORTFOLIO.md#datacore-quality) | Manutenção de equipamentos e evidências de qualidade |
 | [DataCore DCOS](PORTFOLIO.md#datacore-dcos) | Arquitetura de software e integração de sistemas |
 | [Vivat Energy](PORTFOLIO.md#vivat-energy) | Telemetria e qualidade da energia elétrica |
-| [DataCore Labs](PORTFOLIO.md#datacore-labs) | IA aplicada à leitura de documentos técnicos |
+| [DataCore Labs](PORTFOLIO.md#datacore-labs) | Gêmeos digitais de instalações elétricas |
 
 ## Tecnologias que utilizo
 

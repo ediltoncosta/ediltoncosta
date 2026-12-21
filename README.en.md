@@ -1,12 +1,22 @@
-![Edilton Costa · DataCore · Clinical Engineering, applied AI and software architecture](assets/capa-en.png)
+![Edilton Costa · DataCore · Computer Engineer and doctoral student in Computer Science](assets/capa-en.png)
 
 [Português](README.md)　·　**English**　·　[DataCore portfolio](PORTFOLIO.en.md)
 
-I build software for engineering and healthcare. At **DataCore**, I start with a question. **How can people check the results they see?** For an ECG, that starts with signal quality. For a construction estimate, it starts with the source of each measurement and price.
+I’m **Edilton Costa**, a computer engineer and **doctoral student in Computer Science at UNADE**. My research brings together **power quality, telemetry, signal processing and digital twins**. I’m interested in how measurements from critical facilities can help us understand the behaviour of electrical systems.
+
+## Education
+
+| Qualification | Field |
+| --- | --- |
+| Master’s degree | Professional and Technological Education |
+| Postgraduate specialization | Electrical Engineering |
+| Postgraduate specialization | Data Science and Big Data |
+| Postgraduate specialization | Clinical Engineering |
+| Undergraduate degree | Computer Engineering |
 
 ## Clinical engineering
 
-I study how to detect gaps and other faults in biomedical signal acquisition. A chart that connects the points on either side of a gap can hide an entire second of missing data. I keep the gap visible and measure how much of the recording is available.
+A gap in a biomedical signal can disappear from a chart if the software connects the samples on either side. In this bench test, I use a synthetic ECG to show the missing interval and calculate how much of the recording remains available.
 
 [![Synthetic ECG with one missing second out of eight. The recording contains 1,750 of 2,000 samples, or 87.5% coverage.](assets/ecg-en.png)](PORTFOLIO.en.md#clinical-datacore)
 
@@ -22,7 +32,7 @@ I study how to detect gaps and other faults in biomedical signal acquisition. A 
 | [DataCore Quality](PORTFOLIO.en.md#datacore-quality) | Equipment maintenance records and quality checks |
 | [DataCore DCOS](PORTFOLIO.en.md#datacore-dcos) | Software architecture and systems integration |
 | [Vivat Energy](PORTFOLIO.en.md#vivat-energy) | Telemetry and power quality |
-| [DataCore Labs](PORTFOLIO.en.md#datacore-labs) | Applied AI for technical documents |
+| [DataCore Labs](PORTFOLIO.en.md#datacore-labs) | Digital twins of electrical installations |
 
 ## Technologies I use
 
