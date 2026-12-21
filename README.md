@@ -2,7 +2,11 @@
 
 **Português**　·　[English](README.en.md)　·　[Portfólio DataCore](PORTFOLIO.md)
 
-Sou **Edilton Costa**, engenheiro de computação e **doutorando em Ciência da Computação na UNADE**. Pesquiso **qualidade da energia elétrica, telemetria, processamento de sinais e gêmeos digitais**. Meu interesse é entender como as medições de uma instalação crítica ajudam a explicar o comportamento do seu sistema elétrico.
+Sou **Edilton Costa**, engenheiro de computação e **doutorando em Ciência da Computação na UNADE**.
+
+## Pesquisa doutoral
+
+**Telemetria, Gêmeos Digitais e Processamento Computacional de Sinais para a Produção de Evidências da Qualidade da Energia Elétrica em Consumidores Críticos.**
 
 ## Formação acadêmica
 
