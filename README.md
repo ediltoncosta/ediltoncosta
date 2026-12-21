@@ -2,7 +2,7 @@
 
 **Português**　·　[English](README.en.md)　·　[Portfólio DataCore](PORTFOLIO.md)
 
-Sou **Edilton Costa**, engenheiro de computação e **doutorando em Ciência da Computação na UNADE**.
+Sou **Edilton Costa**, engenheiro de computação e **doutorando em Ciência da Computação**.
 
 ## Pesquisa doutoral
 

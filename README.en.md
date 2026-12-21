@@ -2,7 +2,7 @@
 
 [Português](README.md)　·　**English**　·　[DataCore portfolio](PORTFOLIO.en.md)
 
-I’m **Edilton Costa**, a computer engineer and **doctoral student in Computer Science at UNADE**. My research brings together **power quality, telemetry, signal processing and digital twins**. I’m interested in how measurements from critical facilities can help us understand the behaviour of electrical systems.
+I’m **Edilton Costa**, a computer engineer and **doctoral student in Computer Science**. My research brings together **power quality, telemetry, signal processing and digital twins**. I’m interested in how measurements from critical facilities can help us understand the behaviour of electrical systems.
 
 ## Education
 
